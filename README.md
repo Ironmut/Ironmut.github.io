@@ -1,8 +1,8 @@
-# Ironmut • KI-Musikprojekt · Viking-Country-Metal
+# Ironmut • Mensch-KI-Musikprojekt · Viking Country Metal
 
 Landing Page: https://ironmut.github.io/
 
-Ironmut ist ein reines KI-Musikprojekt, erdacht von Iwan Kollegger (Architekt). Keine reale Band.
+Ironmut ist ein Mensch-KI-Musikprojekt von Iwan Kollegger. Ideen, Auswahl, kreative Leitung und Freigaben kommen von Iwan. Musik, Bilder und Teile der Texte entstehen mit KI-Werkzeugen. Community und Organisation werden teilweise von Wotan unterstützt, einem KI-Assistenten. Ironmut ist keine reale Band.
 
 ## Links
 
